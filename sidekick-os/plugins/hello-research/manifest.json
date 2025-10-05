@@ -1,0 +1,6 @@
+{
+  "id": "hello-research",
+  "version": "0.1.0",
+  "workflows": ["web-research"],
+  "permissions": ["search:basic"]
+}
